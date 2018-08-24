@@ -1,1 +1,1 @@
-Welcome to the lasondia wiki!
+Bienvenue sur le wiki de lasondia ! Il fait office de guide d'installation et de lancement. Il n'y a pas de guide d'utilisation, les fonctionnalités de lasondia étant directement accessibles et expliquées dans l'application.
